@@ -2,7 +2,6 @@
 import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
-import logoSrc from "public/logo.svg";
 import { cx } from "lib/cx";
 
 export const TopNavBar = () => {
@@ -21,10 +20,12 @@ export const TopNavBar = () => {
         <Link href="/">
           <span className="sr-only">OpenResume</span>
           <Image
-            src={logoSrc}
+            src="/logo.svg"
             alt="OpenResume Logo"
             className="h-8 w-full"
             priority
+            width={120}
+            height={32}
           />
         </Link>
         <nav
@@ -34,7 +35,7 @@ export const TopNavBar = () => {
           {[
             ["/resume-builder", "Builder"],
             ["/resume-parser", "Parser"],
-          ].map(([href, text]) => (
+          ]?.map(([href, text]) => (
             <Link
               key={text}
               className="rounded-md px-1.5 py-2 text-gray-500 hover:bg-gray-100 focus-visible:bg-gray-100 lg:px-4"

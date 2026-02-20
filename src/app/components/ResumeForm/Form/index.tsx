@@ -1,9 +1,9 @@
-import { ExpanderWithHeightTransition } from "components/ExpanderWithHeightTransition";
+import { ExpanderWithHeightTransition } from "../../ExpanderWithHeightTransition";
 import {
   DeleteIconButton,
   MoveIconButton,
   ShowIconButton,
-} from "components/ResumeForm/Form/IconButton";
+} from "./IconButton";
 import { useAppDispatch, useAppSelector } from "lib/redux/hooks";
 import {
   changeFormHeading,
@@ -27,6 +27,8 @@ import {
   deleteSectionInFormByIdx,
   moveSectionInForm,
 } from "lib/redux/resumeSlice";
+import Icon from '@/components/ui/AppIcon';
+
 
 /**
  * BaseForm is the bare bone form, i.e. just the outline with no title and no control buttons.

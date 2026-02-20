@@ -6,14 +6,14 @@ import {
   useSetInitialStore,
 } from "lib/redux/hooks";
 import { ShowForm, selectFormsOrder } from "lib/redux/settingsSlice";
-import { ProfileForm } from "components/ResumeForm/ProfileForm";
-import { WorkExperiencesForm } from "components/ResumeForm/WorkExperiencesForm";
-import { EducationsForm } from "components/ResumeForm/EducationsForm";
-import { ProjectsForm } from "components/ResumeForm/ProjectsForm";
-import { SkillsForm } from "components/ResumeForm/SkillsForm";
-import { ThemeForm } from "components/ResumeForm/ThemeForm";
-import { CustomForm } from "components/ResumeForm/CustomForm";
-import { FlexboxSpacer } from "components/FlexboxSpacer";
+import { ProfileForm } from "./ProfileForm";
+import { WorkExperiencesForm } from "./WorkExperiencesForm";
+import { EducationsForm } from "./EducationsForm";
+import { ProjectsForm } from "./ProjectsForm";
+import { SkillsForm } from "./SkillsForm";
+import { ThemeForm } from "./ThemeForm";
+import { CustomForm } from "./CustomForm";
+import { FlexboxSpacer } from "../FlexboxSpacer";
 import { cx } from "lib/cx";
 
 const formTypeToComponent: { [type in ShowForm]: () => JSX.Element } = {

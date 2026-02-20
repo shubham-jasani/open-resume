@@ -1,5 +1,5 @@
 import { BaseForm } from "components/ResumeForm/Form";
-import { Input, Textarea } from "components/ResumeForm/Form/InputGroup";
+import { Input, Textarea } from "./Form/InputGroup";
 import { useAppDispatch, useAppSelector } from "lib/redux/hooks";
 import { changeProfile, selectProfile } from "lib/redux/resumeSlice";
 import { ResumeProfile } from "lib/redux/types";

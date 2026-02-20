@@ -8,7 +8,7 @@ import {
 } from "lib/redux/local-storage";
 import { type ShowForm, initialSettings } from "lib/redux/settingsSlice";
 import { useRouter } from "next/navigation";
-import addPdfSrc from "public/assets/add-pdf.svg";
+import addPdfSrc from "../../public/assets/add-pdf.svg";
 import Image from "next/image";
 import { cx } from "lib/cx";
 import { deepClone } from "lib/deep-clone";
@@ -122,6 +122,8 @@ export const ResumeDropzone = ({
             alt="Add pdf"
             aria-hidden="true"
             priority
+            width={56}
+            height={56}
           />
         )}
         {!hasFile ? (

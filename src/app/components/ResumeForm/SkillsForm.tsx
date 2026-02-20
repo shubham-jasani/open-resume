@@ -2,9 +2,9 @@ import { Form } from "components/ResumeForm/Form";
 import {
   BulletListTextarea,
   InputGroupWrapper,
-} from "components/ResumeForm/Form/InputGroup";
-import { FeaturedSkillInput } from "components/ResumeForm/Form/FeaturedSkillInput";
-import { BulletListIconButton } from "components/ResumeForm/Form/IconButton";
+} from "./Form/InputGroup";
+import { FeaturedSkillInput } from "./Form/FeaturedSkillInput";
+import { BulletListIconButton } from "./Form/IconButton";
 import { useAppDispatch, useAppSelector } from "lib/redux/hooks";
 import { selectSkills, changeSkills } from "lib/redux/resumeSlice";
 import {

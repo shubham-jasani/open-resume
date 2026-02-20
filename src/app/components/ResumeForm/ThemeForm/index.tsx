@@ -1,12 +1,12 @@
 import { BaseForm } from "components/ResumeForm/Form";
-import { InputGroupWrapper } from "components/ResumeForm/Form/InputGroup";
-import { THEME_COLORS } from "components/ResumeForm/ThemeForm/constants";
-import { InlineInput } from "components/ResumeForm/ThemeForm/InlineInput";
+import { InputGroupWrapper } from "../Form/InputGroup";
+import { THEME_COLORS } from "./constants";
+import { InlineInput } from "./InlineInput";
 import {
   DocumentSizeSelections,
   FontFamilySelectionsCSR,
   FontSizeSelections,
-} from "components/ResumeForm/ThemeForm/Selection";
+} from "./Selection";
 import {
   changeSettings,
   DEFAULT_THEME_COLOR,

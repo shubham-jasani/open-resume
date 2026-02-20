@@ -1,0 +1,2288 @@
+[
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:24:39.145784",
+    "prompt_tokens": 3,
+    "completion_tokens": 154,
+    "cache_creation_tokens": 20837,
+    "cache_read_tokens": 0,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.002310",
+      "cache_write_cost": "0.078139",
+      "cache_read_cost": "0.000000",
+      "total_cost": "0.080458"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:24:43.348547",
+    "prompt_tokens": 6,
+    "completion_tokens": 138,
+    "cache_creation_tokens": 1206,
+    "cache_read_tokens": 20837,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.002070",
+      "cache_write_cost": "0.004523",
+      "cache_read_cost": "0.006251",
+      "total_cost": "0.012862"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:24:49.779536",
+    "prompt_tokens": 5,
+    "completion_tokens": 321,
+    "cache_creation_tokens": 463,
+    "cache_read_tokens": 22043,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.004815",
+      "cache_write_cost": "0.001736",
+      "cache_read_cost": "0.006613",
+      "total_cost": "0.013179"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:24:54.295084",
+    "prompt_tokens": 4,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 348,
+    "cache_read_tokens": 22506,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001305",
+      "cache_read_cost": "0.006752",
+      "total_cost": "0.008639"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:03.335777",
+    "prompt_tokens": 4,
+    "completion_tokens": 135,
+    "cache_creation_tokens": 223,
+    "cache_read_tokens": 22854,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.002025",
+      "cache_write_cost": "0.000836",
+      "cache_read_cost": "0.006856",
+      "total_cost": "0.009729"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:08.400218",
+    "prompt_tokens": 4,
+    "completion_tokens": 133,
+    "cache_creation_tokens": 550,
+    "cache_read_tokens": 23077,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.001995",
+      "cache_write_cost": "0.002063",
+      "cache_read_cost": "0.006923",
+      "total_cost": "0.010993"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:12.348020",
+    "prompt_tokens": 4,
+    "completion_tokens": 136,
+    "cache_creation_tokens": 435,
+    "cache_read_tokens": 23627,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.002040",
+      "cache_write_cost": "0.001631",
+      "cache_read_cost": "0.007088",
+      "total_cost": "0.010771"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:17.600784",
+    "prompt_tokens": 4,
+    "completion_tokens": 207,
+    "cache_creation_tokens": 724,
+    "cache_read_tokens": 24062,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.003105",
+      "cache_write_cost": "0.002715",
+      "cache_read_cost": "0.007219",
+      "total_cost": "0.013051"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:22.925013",
+    "prompt_tokens": 3,
+    "completion_tokens": 230,
+    "cache_creation_tokens": 340,
+    "cache_read_tokens": 24786,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.003450",
+      "cache_write_cost": "0.001275",
+      "cache_read_cost": "0.007436",
+      "total_cost": "0.012170"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:33.415682",
+    "prompt_tokens": 3,
+    "completion_tokens": 790,
+    "cache_creation_tokens": 1005,
+    "cache_read_tokens": 25126,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.011850",
+      "cache_write_cost": "0.003769",
+      "cache_read_cost": "0.007538",
+      "total_cost": "0.023166"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:26:39.991681",
+    "prompt_tokens": 2,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 874,
+    "cache_read_tokens": 26131,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.003278",
+      "cache_read_cost": "0.007839",
+      "total_cost": "0.011693"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:27:42.270266",
+    "prompt_tokens": 2,
+    "completion_tokens": 317,
+    "cache_creation_tokens": 223,
+    "cache_read_tokens": 27005,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.004755",
+      "cache_write_cost": "0.000836",
+      "cache_read_cost": "0.008101",
+      "total_cost": "0.013699"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:27:48.263544",
+    "prompt_tokens": 1,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 378,
+    "cache_read_tokens": 27228,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001418",
+      "cache_read_cost": "0.008168",
+      "total_cost": "0.010159"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:28:47.754332",
+    "prompt_tokens": 1,
+    "completion_tokens": 127,
+    "cache_creation_tokens": 712,
+    "cache_read_tokens": 27606,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.001905",
+      "cache_write_cost": "0.002670",
+      "cache_read_cost": "0.008282",
+      "total_cost": "0.012860"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:28:53.289647",
+    "prompt_tokens": 1,
+    "completion_tokens": 243,
+    "cache_creation_tokens": 1002,
+    "cache_read_tokens": 28318,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.003645",
+      "cache_write_cost": "0.003757",
+      "cache_read_cost": "0.008495",
+      "total_cost": "0.015901"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:28:58.826372",
+    "prompt_tokens": 0,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 292,
+    "cache_read_tokens": 29320,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001095",
+      "cache_read_cost": "0.008796",
+      "total_cost": "0.010461"
+    }
+  },
+  {
+    "session_id": "259213a7-5b62-49f6-a0bc-ba16d921afe7",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:29:10.757243",
+    "prompt_tokens": 0,
+    "completion_tokens": 676,
+    "cache_creation_tokens": 86,
+    "cache_read_tokens": 29612,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.010140",
+      "cache_write_cost": "0.000323",
+      "cache_read_cost": "0.008884",
+      "total_cost": "0.019346"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:30:56.625543",
+    "prompt_tokens": 3,
+    "completion_tokens": 311,
+    "cache_creation_tokens": 5368,
+    "cache_read_tokens": 15937,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.004665",
+      "cache_write_cost": "0.020130",
+      "cache_read_cost": "0.004781",
+      "total_cost": "0.029585"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:30:59.948260",
+    "prompt_tokens": 7,
+    "completion_tokens": 94,
+    "cache_creation_tokens": 445,
+    "cache_read_tokens": 21305,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000021",
+      "output_cost": "0.001410",
+      "cache_write_cost": "0.001669",
+      "cache_read_cost": "0.006391",
+      "total_cost": "0.009491"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:31:03.788561",
+    "prompt_tokens": 5,
+    "completion_tokens": 108,
+    "cache_creation_tokens": 125,
+    "cache_read_tokens": 21750,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001620",
+      "cache_write_cost": "0.000469",
+      "cache_read_cost": "0.006525",
+      "total_cost": "0.008629"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:31:07.489294",
+    "prompt_tokens": 5,
+    "completion_tokens": 127,
+    "cache_creation_tokens": 1826,
+    "cache_read_tokens": 21875,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001905",
+      "cache_write_cost": "0.006848",
+      "cache_read_cost": "0.006562",
+      "total_cost": "0.015330"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:31:14.258244",
+    "prompt_tokens": 5,
+    "completion_tokens": 227,
+    "cache_creation_tokens": 3342,
+    "cache_read_tokens": 23701,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.003405",
+      "cache_write_cost": "0.012533",
+      "cache_read_cost": "0.007110",
+      "total_cost": "0.023063"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:31:30.739200",
+    "prompt_tokens": 5,
+    "completion_tokens": 1841,
+    "cache_creation_tokens": 325,
+    "cache_read_tokens": 27043,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.027615",
+      "cache_write_cost": "0.001219",
+      "cache_read_cost": "0.008113",
+      "total_cost": "0.036962"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:31:37.356082",
+    "prompt_tokens": 6,
+    "completion_tokens": 106,
+    "cache_creation_tokens": 2015,
+    "cache_read_tokens": 27368,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001590",
+      "cache_write_cost": "0.007556",
+      "cache_read_cost": "0.008210",
+      "total_cost": "0.017375"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:33:22.385996",
+    "prompt_tokens": 6,
+    "completion_tokens": 114,
+    "cache_creation_tokens": 916,
+    "cache_read_tokens": 29383,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001710",
+      "cache_write_cost": "0.003435",
+      "cache_read_cost": "0.008815",
+      "total_cost": "0.013978"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:33:29.166202",
+    "prompt_tokens": 5,
+    "completion_tokens": 184,
+    "cache_creation_tokens": 581,
+    "cache_read_tokens": 30299,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.002760",
+      "cache_write_cost": "0.002179",
+      "cache_read_cost": "0.009090",
+      "total_cost": "0.014043"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:33:34.616149",
+    "prompt_tokens": 4,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 233,
+    "cache_read_tokens": 30880,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.000874",
+      "cache_read_cost": "0.009264",
+      "total_cost": "0.010720"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:34:12.897304",
+    "prompt_tokens": 4,
+    "completion_tokens": 115,
+    "cache_creation_tokens": 705,
+    "cache_read_tokens": 31113,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.001725",
+      "cache_write_cost": "0.002644",
+      "cache_read_cost": "0.009334",
+      "total_cost": "0.013715"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:34:17.508339",
+    "prompt_tokens": 3,
+    "completion_tokens": 207,
+    "cache_creation_tokens": 243,
+    "cache_read_tokens": 31818,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.003105",
+      "cache_write_cost": "0.000911",
+      "cache_read_cost": "0.009545",
+      "total_cost": "0.013571"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:34:23.459839",
+    "prompt_tokens": 2,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 256,
+    "cache_read_tokens": 32061,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.000960",
+      "cache_read_cost": "0.009618",
+      "total_cost": "0.011154"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:34:54.435890",
+    "prompt_tokens": 2,
+    "completion_tokens": 101,
+    "cache_creation_tokens": 702,
+    "cache_read_tokens": 32317,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.001515",
+      "cache_write_cost": "0.002632",
+      "cache_read_cost": "0.009695",
+      "total_cost": "0.013849"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:35:00.495521",
+    "prompt_tokens": 2,
+    "completion_tokens": 337,
+    "cache_creation_tokens": 2445,
+    "cache_read_tokens": 33019,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.005055",
+      "cache_write_cost": "0.009169",
+      "cache_read_cost": "0.009906",
+      "total_cost": "0.024135"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:35:06.589143",
+    "prompt_tokens": 1,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 386,
+    "cache_read_tokens": 35464,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001448",
+      "cache_read_cost": "0.010639",
+      "total_cost": "0.012660"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:35:11.016839",
+    "prompt_tokens": 0,
+    "completion_tokens": 106,
+    "cache_creation_tokens": 87,
+    "cache_read_tokens": 35850,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.001590",
+      "cache_write_cost": "0.000326",
+      "cache_read_cost": "0.010755",
+      "total_cost": "0.012671"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:35:15.258174",
+    "prompt_tokens": 0,
+    "completion_tokens": 68,
+    "cache_creation_tokens": 222,
+    "cache_read_tokens": 35937,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.001020",
+      "cache_write_cost": "0.000833",
+      "cache_read_cost": "0.010781",
+      "total_cost": "0.012634"
+    }
+  },
+  {
+    "session_id": "4bb0b124-76d9-4766-a9d3-71562c7dea36",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:35:26.550089",
+    "prompt_tokens": 0,
+    "completion_tokens": 418,
+    "cache_creation_tokens": 165,
+    "cache_read_tokens": 36159,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.006270",
+      "cache_write_cost": "0.000619",
+      "cache_read_cost": "0.010848",
+      "total_cost": "0.017736"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:38:15.503568",
+    "prompt_tokens": 3,
+    "completion_tokens": 244,
+    "cache_creation_tokens": 5532,
+    "cache_read_tokens": 15937,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.003660",
+      "cache_write_cost": "0.020745",
+      "cache_read_cost": "0.004781",
+      "total_cost": "0.029195"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:38:30.169670",
+    "prompt_tokens": 7,
+    "completion_tokens": 1406,
+    "cache_creation_tokens": 2830,
+    "cache_read_tokens": 21469,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000021",
+      "output_cost": "0.021090",
+      "cache_write_cost": "0.010613",
+      "cache_read_cost": "0.006441",
+      "total_cost": "0.038164"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:38:36.700974",
+    "prompt_tokens": 5,
+    "completion_tokens": 46,
+    "cache_creation_tokens": 1458,
+    "cache_read_tokens": 24299,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.000690",
+      "cache_write_cost": "0.005468",
+      "cache_read_cost": "0.007290",
+      "total_cost": "0.013462"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:39:32.752817",
+    "prompt_tokens": 5,
+    "completion_tokens": 117,
+    "cache_creation_tokens": 700,
+    "cache_read_tokens": 25757,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001755",
+      "cache_write_cost": "0.002625",
+      "cache_read_cost": "0.007727",
+      "total_cost": "0.012122"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:39:38.148836",
+    "prompt_tokens": 5,
+    "completion_tokens": 230,
+    "cache_creation_tokens": 553,
+    "cache_read_tokens": 26457,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.003450",
+      "cache_write_cost": "0.002074",
+      "cache_read_cost": "0.007937",
+      "total_cost": "0.013476"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:39:43.482006",
+    "prompt_tokens": 4,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 279,
+    "cache_read_tokens": 27010,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001046",
+      "cache_read_cost": "0.008103",
+      "total_cost": "0.009731"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:40:14.057327",
+    "prompt_tokens": 4,
+    "completion_tokens": 123,
+    "cache_creation_tokens": 702,
+    "cache_read_tokens": 27289,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.001845",
+      "cache_write_cost": "0.002632",
+      "cache_read_cost": "0.008187",
+      "total_cost": "0.012676"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:40:19.162398",
+    "prompt_tokens": 4,
+    "completion_tokens": 238,
+    "cache_creation_tokens": 245,
+    "cache_read_tokens": 27991,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.003570",
+      "cache_write_cost": "0.000919",
+      "cache_read_cost": "0.008397",
+      "total_cost": "0.012898"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:40:25.143913",
+    "prompt_tokens": 3,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 287,
+    "cache_read_tokens": 28236,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001076",
+      "cache_read_cost": "0.008471",
+      "total_cost": "0.010126"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:40:55.924880",
+    "prompt_tokens": 3,
+    "completion_tokens": 110,
+    "cache_creation_tokens": 692,
+    "cache_read_tokens": 28523,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001650",
+      "cache_write_cost": "0.002595",
+      "cache_read_cost": "0.008557",
+      "total_cost": "0.012811"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:41:02.738773",
+    "prompt_tokens": 3,
+    "completion_tokens": 370,
+    "cache_creation_tokens": 2439,
+    "cache_read_tokens": 29215,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.005550",
+      "cache_write_cost": "0.009146",
+      "cache_read_cost": "0.008764",
+      "total_cost": "0.023470"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:41:07.799069",
+    "prompt_tokens": 2,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 419,
+    "cache_read_tokens": 31654,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001571",
+      "cache_read_cost": "0.009496",
+      "total_cost": "0.011643"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:41:20.891960",
+    "prompt_tokens": 1,
+    "completion_tokens": 113,
+    "cache_creation_tokens": 87,
+    "cache_read_tokens": 32073,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.001695",
+      "cache_write_cost": "0.000326",
+      "cache_read_cost": "0.009622",
+      "total_cost": "0.011646"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:41:25.341055",
+    "prompt_tokens": 1,
+    "completion_tokens": 107,
+    "cache_creation_tokens": 313,
+    "cache_read_tokens": 32160,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.001605",
+      "cache_write_cost": "0.001174",
+      "cache_read_cost": "0.009648",
+      "total_cost": "0.012430"
+    }
+  },
+  {
+    "session_id": "1c183dbc-80ad-4a33-ba65-4a4ac571e765",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:41:38.562859",
+    "prompt_tokens": 1,
+    "completion_tokens": 610,
+    "cache_creation_tokens": 173,
+    "cache_read_tokens": 32473,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.009150",
+      "cache_write_cost": "0.000649",
+      "cache_read_cost": "0.009742",
+      "total_cost": "0.019544"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:43:41.684848",
+    "prompt_tokens": 3,
+    "completion_tokens": 245,
+    "cache_creation_tokens": 5492,
+    "cache_read_tokens": 15937,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.003675",
+      "cache_write_cost": "0.020595",
+      "cache_read_cost": "0.004781",
+      "total_cost": "0.029060"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:43:47.178486",
+    "prompt_tokens": 6,
+    "completion_tokens": 184,
+    "cache_creation_tokens": 1544,
+    "cache_read_tokens": 21429,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.002760",
+      "cache_write_cost": "0.005790",
+      "cache_read_cost": "0.006429",
+      "total_cost": "0.014997"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:43:52.929076",
+    "prompt_tokens": 6,
+    "completion_tokens": 266,
+    "cache_creation_tokens": 2263,
+    "cache_read_tokens": 22973,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.003990",
+      "cache_write_cost": "0.008486",
+      "cache_read_cost": "0.006892",
+      "total_cost": "0.019386"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:43:58.082121",
+    "prompt_tokens": 5,
+    "completion_tokens": 36,
+    "cache_creation_tokens": 300,
+    "cache_read_tokens": 25236,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.000540",
+      "cache_write_cost": "0.001125",
+      "cache_read_cost": "0.007571",
+      "total_cost": "0.009251"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:44:50.262394",
+    "prompt_tokens": 5,
+    "completion_tokens": 115,
+    "cache_creation_tokens": 712,
+    "cache_read_tokens": 25536,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001725",
+      "cache_write_cost": "0.002670",
+      "cache_read_cost": "0.007661",
+      "total_cost": "0.012071"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:44:54.756320",
+    "prompt_tokens": 5,
+    "completion_tokens": 161,
+    "cache_creation_tokens": 274,
+    "cache_read_tokens": 26248,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.002415",
+      "cache_write_cost": "0.001027",
+      "cache_read_cost": "0.007874",
+      "total_cost": "0.011332"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:44:59.920275",
+    "prompt_tokens": 4,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 210,
+    "cache_read_tokens": 26522,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.000788",
+      "cache_read_cost": "0.007957",
+      "total_cost": "0.009326"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:45:33.479104",
+    "prompt_tokens": 4,
+    "completion_tokens": 116,
+    "cache_creation_tokens": 709,
+    "cache_read_tokens": 26732,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.001740",
+      "cache_write_cost": "0.002659",
+      "cache_read_cost": "0.008020",
+      "total_cost": "0.012430"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:45:38.631393",
+    "prompt_tokens": 4,
+    "completion_tokens": 228,
+    "cache_creation_tokens": 582,
+    "cache_read_tokens": 27441,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.003420",
+      "cache_write_cost": "0.002182",
+      "cache_read_cost": "0.008232",
+      "total_cost": "0.013847"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:45:43.717254",
+    "prompt_tokens": 3,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 277,
+    "cache_read_tokens": 28023,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001039",
+      "cache_read_cost": "0.008407",
+      "total_cost": "0.010025"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:14.158852",
+    "prompt_tokens": 3,
+    "completion_tokens": 81,
+    "cache_creation_tokens": 705,
+    "cache_read_tokens": 28300,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001215",
+      "cache_write_cost": "0.002644",
+      "cache_read_cost": "0.008490",
+      "total_cost": "0.012358"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:17.950252",
+    "prompt_tokens": 3,
+    "completion_tokens": 102,
+    "cache_creation_tokens": 872,
+    "cache_read_tokens": 29005,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001530",
+      "cache_write_cost": "0.003270",
+      "cache_read_cost": "0.008701",
+      "total_cost": "0.013510"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:22.961959",
+    "prompt_tokens": 3,
+    "completion_tokens": 121,
+    "cache_creation_tokens": 539,
+    "cache_read_tokens": 29877,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001815",
+      "cache_write_cost": "0.002021",
+      "cache_read_cost": "0.008963",
+      "total_cost": "0.012808"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:30.091925",
+    "prompt_tokens": 3,
+    "completion_tokens": 549,
+    "cache_creation_tokens": 269,
+    "cache_read_tokens": 30416,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.008235",
+      "cache_write_cost": "0.001009",
+      "cache_read_cost": "0.009125",
+      "total_cost": "0.018378"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:36.826237",
+    "prompt_tokens": 2,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 598,
+    "cache_read_tokens": 30685,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.002243",
+      "cache_read_cost": "0.009206",
+      "total_cost": "0.012024"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:41.322141",
+    "prompt_tokens": 1,
+    "completion_tokens": 112,
+    "cache_creation_tokens": 87,
+    "cache_read_tokens": 31283,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.001680",
+      "cache_write_cost": "0.000326",
+      "cache_read_cost": "0.009385",
+      "total_cost": "0.011394"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:45.733666",
+    "prompt_tokens": 1,
+    "completion_tokens": 112,
+    "cache_creation_tokens": 260,
+    "cache_read_tokens": 31370,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.001680",
+      "cache_write_cost": "0.000975",
+      "cache_read_cost": "0.009411",
+      "total_cost": "0.012069"
+    }
+  },
+  {
+    "session_id": "06eb9459-3bb9-4890-9b99-e493c5c877f1",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:46:56.517269",
+    "prompt_tokens": 0,
+    "completion_tokens": 486,
+    "cache_creation_tokens": 257,
+    "cache_read_tokens": 31630,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.007290",
+      "cache_write_cost": "0.000964",
+      "cache_read_cost": "0.009489",
+      "total_cost": "0.017743"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:49:02.046677",
+    "prompt_tokens": 3,
+    "completion_tokens": 160,
+    "cache_creation_tokens": 5539,
+    "cache_read_tokens": 15937,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.002400",
+      "cache_write_cost": "0.020771",
+      "cache_read_cost": "0.004781",
+      "total_cost": "0.027961"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:49:06.118845",
+    "prompt_tokens": 6,
+    "completion_tokens": 110,
+    "cache_creation_tokens": 545,
+    "cache_read_tokens": 21476,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001650",
+      "cache_write_cost": "0.002044",
+      "cache_read_cost": "0.006443",
+      "total_cost": "0.010155"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:49:10.442833",
+    "prompt_tokens": 6,
+    "completion_tokens": 104,
+    "cache_creation_tokens": 550,
+    "cache_read_tokens": 22021,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001560",
+      "cache_write_cost": "0.002063",
+      "cache_read_cost": "0.006606",
+      "total_cost": "0.010247"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:49:17.414416",
+    "prompt_tokens": 6,
+    "completion_tokens": 556,
+    "cache_creation_tokens": 1413,
+    "cache_read_tokens": 22571,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.008340",
+      "cache_write_cost": "0.005299",
+      "cache_read_cost": "0.006771",
+      "total_cost": "0.020428"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:49:22.868883",
+    "prompt_tokens": 5,
+    "completion_tokens": 46,
+    "cache_creation_tokens": 597,
+    "cache_read_tokens": 23984,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.000690",
+      "cache_write_cost": "0.002239",
+      "cache_read_cost": "0.007195",
+      "total_cost": "0.010139"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:50:06.312856",
+    "prompt_tokens": 5,
+    "completion_tokens": 117,
+    "cache_creation_tokens": 713,
+    "cache_read_tokens": 24581,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001755",
+      "cache_write_cost": "0.002674",
+      "cache_read_cost": "0.007374",
+      "total_cost": "0.011818"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:50:12.662580",
+    "prompt_tokens": 4,
+    "completion_tokens": 181,
+    "cache_creation_tokens": 245,
+    "cache_read_tokens": 25294,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.002715",
+      "cache_write_cost": "0.000919",
+      "cache_read_cost": "0.007588",
+      "total_cost": "0.011234"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:50:17.879317",
+    "prompt_tokens": 3,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 230,
+    "cache_read_tokens": 25539,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.000862",
+      "cache_read_cost": "0.007662",
+      "total_cost": "0.009103"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:50:52.185694",
+    "prompt_tokens": 3,
+    "completion_tokens": 112,
+    "cache_creation_tokens": 702,
+    "cache_read_tokens": 25769,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001680",
+      "cache_write_cost": "0.002632",
+      "cache_read_cost": "0.007731",
+      "total_cost": "0.012052"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:50:56.319568",
+    "prompt_tokens": 3,
+    "completion_tokens": 110,
+    "cache_creation_tokens": 260,
+    "cache_read_tokens": 26471,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001650",
+      "cache_write_cost": "0.000975",
+      "cache_read_cost": "0.007941",
+      "total_cost": "0.010575"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:00.683463",
+    "prompt_tokens": 3,
+    "completion_tokens": 144,
+    "cache_creation_tokens": 331,
+    "cache_read_tokens": 26731,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.002160",
+      "cache_write_cost": "0.001241",
+      "cache_read_cost": "0.008019",
+      "total_cost": "0.011430"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:05.496706",
+    "prompt_tokens": 3,
+    "completion_tokens": 275,
+    "cache_creation_tokens": 355,
+    "cache_read_tokens": 27062,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.004125",
+      "cache_write_cost": "0.001331",
+      "cache_read_cost": "0.008119",
+      "total_cost": "0.013584"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:10.354483",
+    "prompt_tokens": 2,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 324,
+    "cache_read_tokens": 27417,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001215",
+      "cache_read_cost": "0.008225",
+      "total_cost": "0.010016"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:40.114409",
+    "prompt_tokens": 2,
+    "completion_tokens": 83,
+    "cache_creation_tokens": 705,
+    "cache_read_tokens": 27741,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.001245",
+      "cache_write_cost": "0.002644",
+      "cache_read_cost": "0.008322",
+      "total_cost": "0.012217"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:44.072319",
+    "prompt_tokens": 2,
+    "completion_tokens": 122,
+    "cache_creation_tokens": 1088,
+    "cache_read_tokens": 28446,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.001830",
+      "cache_write_cost": "0.004080",
+      "cache_read_cost": "0.008534",
+      "total_cost": "0.014450"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:48.805196",
+    "prompt_tokens": 2,
+    "completion_tokens": 136,
+    "cache_creation_tokens": 562,
+    "cache_read_tokens": 29534,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.002040",
+      "cache_write_cost": "0.002107",
+      "cache_read_cost": "0.008860",
+      "total_cost": "0.013014"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:53.879889",
+    "prompt_tokens": 1,
+    "completion_tokens": 137,
+    "cache_creation_tokens": 264,
+    "cache_read_tokens": 30096,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.002055",
+      "cache_write_cost": "0.000990",
+      "cache_read_cost": "0.009029",
+      "total_cost": "0.012077"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:51:59.303981",
+    "prompt_tokens": 1,
+    "completion_tokens": 218,
+    "cache_creation_tokens": 1006,
+    "cache_read_tokens": 30360,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.003270",
+      "cache_write_cost": "0.003773",
+      "cache_read_cost": "0.009108",
+      "total_cost": "0.016154"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:52:04.351325",
+    "prompt_tokens": 0,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 267,
+    "cache_read_tokens": 31366,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001001",
+      "cache_read_cost": "0.009410",
+      "total_cost": "0.010981"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:52:08.818371",
+    "prompt_tokens": 0,
+    "completion_tokens": 63,
+    "cache_creation_tokens": 86,
+    "cache_read_tokens": 31633,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.000945",
+      "cache_write_cost": "0.000323",
+      "cache_read_cost": "0.009490",
+      "total_cost": "0.010757"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:52:13.782645",
+    "prompt_tokens": 0,
+    "completion_tokens": 121,
+    "cache_creation_tokens": 2706,
+    "cache_read_tokens": 31719,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.001815",
+      "cache_write_cost": "0.010148",
+      "cache_read_cost": "0.009516",
+      "total_cost": "0.021478"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:52:22.515153",
+    "prompt_tokens": 0,
+    "completion_tokens": 580,
+    "cache_creation_tokens": 465,
+    "cache_read_tokens": 34425,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.008700",
+      "cache_write_cost": "0.001744",
+      "cache_read_cost": "0.010327",
+      "total_cost": "0.020771"
+    }
+  },
+  {
+    "session_id": "5e1144fb-9b34-4740-b981-b8de1caeb894",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:52:33.709488",
+    "prompt_tokens": 0,
+    "completion_tokens": 378,
+    "cache_creation_tokens": 629,
+    "cache_read_tokens": 34890,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.005670",
+      "cache_write_cost": "0.002359",
+      "cache_read_cost": "0.010467",
+      "total_cost": "0.018496"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:27.342166",
+    "prompt_tokens": 3,
+    "completion_tokens": 126,
+    "cache_creation_tokens": 22393,
+    "cache_read_tokens": 0,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001890",
+      "cache_write_cost": "0.083974",
+      "cache_read_cost": "0.000000",
+      "total_cost": "0.085873"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:31.258831",
+    "prompt_tokens": 6,
+    "completion_tokens": 92,
+    "cache_creation_tokens": 1451,
+    "cache_read_tokens": 22393,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001380",
+      "cache_write_cost": "0.005441",
+      "cache_read_cost": "0.006718",
+      "total_cost": "0.013557"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:34.930876",
+    "prompt_tokens": 6,
+    "completion_tokens": 106,
+    "cache_creation_tokens": 592,
+    "cache_read_tokens": 23844,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001590",
+      "cache_write_cost": "0.002220",
+      "cache_read_cost": "0.007153",
+      "total_cost": "0.010981"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:41.652692",
+    "prompt_tokens": 6,
+    "completion_tokens": 365,
+    "cache_creation_tokens": 1178,
+    "cache_read_tokens": 24436,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.005475",
+      "cache_write_cost": "0.004418",
+      "cache_read_cost": "0.007331",
+      "total_cost": "0.017241"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:46.759198",
+    "prompt_tokens": 5,
+    "completion_tokens": 95,
+    "cache_creation_tokens": 399,
+    "cache_read_tokens": 25614,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001425",
+      "cache_write_cost": "0.001496",
+      "cache_read_cost": "0.007684",
+      "total_cost": "0.010620"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:54.507244",
+    "prompt_tokens": 4,
+    "completion_tokens": 837,
+    "cache_creation_tokens": 926,
+    "cache_read_tokens": 26013,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.012555",
+      "cache_write_cost": "0.003472",
+      "cache_read_cost": "0.007804",
+      "total_cost": "0.023843"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:56:59.544562",
+    "prompt_tokens": 3,
+    "completion_tokens": 46,
+    "cache_creation_tokens": 880,
+    "cache_read_tokens": 26939,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.000690",
+      "cache_write_cost": "0.003300",
+      "cache_read_cost": "0.008082",
+      "total_cost": "0.012081"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:57:35.609680",
+    "prompt_tokens": 3,
+    "completion_tokens": 117,
+    "cache_creation_tokens": 710,
+    "cache_read_tokens": 27819,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001755",
+      "cache_write_cost": "0.002662",
+      "cache_read_cost": "0.008346",
+      "total_cost": "0.012772"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:57:40.533073",
+    "prompt_tokens": 3,
+    "completion_tokens": 227,
+    "cache_creation_tokens": 983,
+    "cache_read_tokens": 28529,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.003405",
+      "cache_write_cost": "0.003686",
+      "cache_read_cost": "0.008559",
+      "total_cost": "0.015659"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:57:45.471400",
+    "prompt_tokens": 2,
+    "completion_tokens": 45,
+    "cache_creation_tokens": 276,
+    "cache_read_tokens": 29512,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000675",
+      "cache_write_cost": "0.001035",
+      "cache_read_cost": "0.008854",
+      "total_cost": "0.010570"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:58:17.522030",
+    "prompt_tokens": 2,
+    "completion_tokens": 119,
+    "cache_creation_tokens": 712,
+    "cache_read_tokens": 29788,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.001785",
+      "cache_write_cost": "0.002670",
+      "cache_read_cost": "0.008936",
+      "total_cost": "0.013397"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:58:21.891266",
+    "prompt_tokens": 1,
+    "completion_tokens": 210,
+    "cache_creation_tokens": 247,
+    "cache_read_tokens": 30500,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.003150",
+      "cache_write_cost": "0.000926",
+      "cache_read_cost": "0.009150",
+      "total_cost": "0.013229"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:58:27.054800",
+    "prompt_tokens": 0,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 259,
+    "cache_read_tokens": 30747,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.000971",
+      "cache_read_cost": "0.009224",
+      "total_cost": "0.010765"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:58:58.478079",
+    "prompt_tokens": 0,
+    "completion_tokens": 103,
+    "cache_creation_tokens": 702,
+    "cache_read_tokens": 31006,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.001545",
+      "cache_write_cost": "0.002632",
+      "cache_read_cost": "0.009302",
+      "total_cost": "0.013479"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:59:02.261957",
+    "prompt_tokens": 0,
+    "completion_tokens": 96,
+    "cache_creation_tokens": 2447,
+    "cache_read_tokens": 31708,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.001440",
+      "cache_write_cost": "0.009176",
+      "cache_read_cost": "0.009512",
+      "total_cost": "0.020129"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:59:22.128113",
+    "prompt_tokens": 0,
+    "completion_tokens": 2980,
+    "cache_creation_tokens": 454,
+    "cache_read_tokens": 34155,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.044700",
+      "cache_write_cost": "0.001703",
+      "cache_read_cost": "0.010247",
+      "total_cost": "0.056649"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:59:27.734387",
+    "prompt_tokens": 0,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 3040,
+    "cache_read_tokens": 34609,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.011400",
+      "cache_read_cost": "0.010383",
+      "total_cost": "0.022353"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:59:31.707679",
+    "prompt_tokens": 0,
+    "completion_tokens": 62,
+    "cache_creation_tokens": 86,
+    "cache_read_tokens": 37649,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.000930",
+      "cache_write_cost": "0.000323",
+      "cache_read_cost": "0.011295",
+      "total_cost": "0.012547"
+    }
+  },
+  {
+    "session_id": "5a0a5954-0b2f-4f22-8177-2f803964450d",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T06:59:42.889689",
+    "prompt_tokens": 0,
+    "completion_tokens": 500,
+    "cache_creation_tokens": 1390,
+    "cache_read_tokens": 37735,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.007500",
+      "cache_write_cost": "0.005213",
+      "cache_read_cost": "0.011320",
+      "total_cost": "0.024033"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:03:26.804322",
+    "prompt_tokens": 3,
+    "completion_tokens": 73,
+    "cache_creation_tokens": 21308,
+    "cache_read_tokens": 0,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.001095",
+      "cache_write_cost": "0.079905",
+      "cache_read_cost": "0.000000",
+      "total_cost": "0.081009"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:03:32.029710",
+    "prompt_tokens": 6,
+    "completion_tokens": 110,
+    "cache_creation_tokens": 726,
+    "cache_read_tokens": 21308,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001650",
+      "cache_write_cost": "0.002723",
+      "cache_read_cost": "0.006392",
+      "total_cost": "0.010783"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:03:36.473240",
+    "prompt_tokens": 6,
+    "completion_tokens": 115,
+    "cache_creation_tokens": 300,
+    "cache_read_tokens": 22034,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.001725",
+      "cache_write_cost": "0.001125",
+      "cache_read_cost": "0.006610",
+      "total_cost": "0.009478"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:03:45.750567",
+    "prompt_tokens": 6,
+    "completion_tokens": 560,
+    "cache_creation_tokens": 696,
+    "cache_read_tokens": 22334,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000018",
+      "output_cost": "0.008400",
+      "cache_write_cost": "0.002610",
+      "cache_read_cost": "0.006700",
+      "total_cost": "0.017728"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:03:51.171662",
+    "prompt_tokens": 5,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 594,
+    "cache_read_tokens": 23030,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.002227",
+      "cache_read_cost": "0.006909",
+      "total_cost": "0.009721"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:04:24.556276",
+    "prompt_tokens": 5,
+    "completion_tokens": 128,
+    "cache_creation_tokens": 712,
+    "cache_read_tokens": 23624,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.001920",
+      "cache_write_cost": "0.002670",
+      "cache_read_cost": "0.007087",
+      "total_cost": "0.011692"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:04:35.219414",
+    "prompt_tokens": 5,
+    "completion_tokens": 177,
+    "cache_creation_tokens": 598,
+    "cache_read_tokens": 24336,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.002655",
+      "cache_write_cost": "0.002243",
+      "cache_read_cost": "0.007301",
+      "total_cost": "0.012213"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:04:42.104256",
+    "prompt_tokens": 5,
+    "completion_tokens": 214,
+    "cache_creation_tokens": 303,
+    "cache_read_tokens": 24934,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000015",
+      "output_cost": "0.003210",
+      "cache_write_cost": "0.001136",
+      "cache_read_cost": "0.007480",
+      "total_cost": "0.011841"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:04:47.637464",
+    "prompt_tokens": 4,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 263,
+    "cache_read_tokens": 25237,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.000986",
+      "cache_read_cost": "0.007571",
+      "total_cost": "0.009139"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:05:18.747264",
+    "prompt_tokens": 4,
+    "completion_tokens": 127,
+    "cache_creation_tokens": 709,
+    "cache_read_tokens": 25500,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000012",
+      "output_cost": "0.001905",
+      "cache_write_cost": "0.002659",
+      "cache_read_cost": "0.007650",
+      "total_cost": "0.012226"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:05:24.604946",
+    "prompt_tokens": 3,
+    "completion_tokens": 273,
+    "cache_creation_tokens": 262,
+    "cache_read_tokens": 26209,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000009",
+      "output_cost": "0.004095",
+      "cache_write_cost": "0.000983",
+      "cache_read_cost": "0.007863",
+      "total_cost": "0.012949"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:05:29.900031",
+    "prompt_tokens": 2,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 322,
+    "cache_read_tokens": 26471,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001208",
+      "cache_read_cost": "0.007941",
+      "total_cost": "0.009725"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:06:01.099903",
+    "prompt_tokens": 2,
+    "completion_tokens": 264,
+    "cache_creation_tokens": 705,
+    "cache_read_tokens": 26793,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000006",
+      "output_cost": "0.003960",
+      "cache_write_cost": "0.002644",
+      "cache_read_cost": "0.008038",
+      "total_cost": "0.014648"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:06:06.711306",
+    "prompt_tokens": 1,
+    "completion_tokens": 38,
+    "cache_creation_tokens": 313,
+    "cache_read_tokens": 27498,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000003",
+      "output_cost": "0.000570",
+      "cache_write_cost": "0.001174",
+      "cache_read_cost": "0.008249",
+      "total_cost": "0.009996"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:06:10.883938",
+    "prompt_tokens": 0,
+    "completion_tokens": 122,
+    "cache_creation_tokens": 87,
+    "cache_read_tokens": 27811,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.001830",
+      "cache_write_cost": "0.000326",
+      "cache_read_cost": "0.008343",
+      "total_cost": "0.010500"
+    }
+  },
+  {
+    "session_id": "15e94bdf-71eb-4d4c-a648-e653c44a939b",
+    "operation_name": "code_generation_agent_v2",
+    "timestamp": "2026-02-20T07:06:21.545838",
+    "prompt_tokens": 0,
+    "completion_tokens": 358,
+    "cache_creation_tokens": 245,
+    "cache_read_tokens": 27898,
+    "successful_requests": 0,
+    "cost": {
+      "pricing_tier": "\u2264 200K tokens",
+      "input_cost": "0.000000",
+      "output_cost": "0.005370",
+      "cache_write_cost": "0.000919",
+      "cache_read_cost": "0.008369",
+      "total_cost": "0.014658"
+    }
+  }
+]

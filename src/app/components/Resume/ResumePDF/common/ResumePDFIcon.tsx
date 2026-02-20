@@ -1,5 +1,5 @@
 import { Svg, Path } from "@react-pdf/renderer";
-import { styles } from "components/Resume/ResumePDF/styles";
+import { styles } from "../styles";
 
 /**
  * Font Awesome Pro 6.4.0 by @fontawesome - https://fontawesome.com License
@@ -27,12 +27,7 @@ const TYPE_TO_PATH_D = {
 } as const;
 
 export type IconType =
-  | "email"
-  | "phone"
-  | "location"
-  | "url"
-  | "url_github"
-  | "url_linkedin";
+  | "email" |"phone" |"location" |"url" |"url_github" |"url_linkedin";
 
 export const ResumePDFIcon = ({
   type,

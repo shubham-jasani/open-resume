@@ -1,9 +1,9 @@
 "use client";
 import { useEffect, useState, useRef } from "react";
-import { ResumePDF } from "components/Resume/ResumePDF";
+import { ResumePDF } from "../components/Resume/ResumePDF";
 import { initialResumeState } from "lib/redux/resumeSlice";
 import { initialSettings } from "lib/redux/settingsSlice";
-import { ResumeIframeCSR } from "components/Resume/ResumeIFrame";
+import { ResumeIframeCSR } from "../components/Resume/ResumeIFrame";
 import { START_HOME_RESUME, END_HOME_RESUME } from "home/constants";
 import { makeObjectCharIterator } from "lib/make-object-char-iterator";
 import { useTailwindBreakpoints } from "lib/hooks/useTailwindBreakpoints";
@@ -29,16 +29,16 @@ export const AutoTypingResume = () => {
 
   useEffect(() => {
     const intervalId = setInterval(() => {
-      let next = resumeCharIterator.current.next();
+      let next = resumeCharIterator?.current?.next();
       for (let i = 0; i < CHARS_PER_INTERVAL - 1; i++) {
-        next = resumeCharIterator.current.next();
+        next = resumeCharIterator?.current?.next();
       }
-      if (!next.done) {
-        setResume(next.value);
+      if (!next?.done) {
+        setResume(next?.value);
       } else {
         // Sometimes the iterator doesn't end on the last char,
         // so we manually set its end state here
-        if (!hasSetEndResume.current) {
+        if (!hasSetEndResume?.current) {
           setResume(END_HOME_RESUME);
           hasSetEndResume.current = true;
         }
@@ -67,12 +67,11 @@ export const AutoTypingResume = () => {
             ...initialSettings,
             fontSize: "12",
             formToHeading: {
-              workExperiences: resume.workExperiences[0].company
-                ? "WORK EXPERIENCE"
-                : "",
-              educations: resume.educations[0].school ? "EDUCATION" : "",
-              projects: resume.projects[0].project ? "PROJECT" : "",
-              skills: resume.skills.featuredSkills[0].skill ? "SKILLS" : "",
+              workExperiences: resume?.workExperiences?.[0]?.company
+                ? "WORK EXPERIENCE" :"",
+              educations: resume?.educations?.[0]?.school ? "EDUCATION" : "",
+              projects: resume?.projects?.[0]?.project ? "PROJECT" : "",
+              skills: resume?.skills?.featuredSkills?.[0]?.skill ? "SKILLS" : "",
               custom: "CUSTOM SECTION",
             },
           }}

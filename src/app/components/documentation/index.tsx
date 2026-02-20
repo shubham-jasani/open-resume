@@ -1,7 +1,7 @@
-import { Heading } from "components/documentation/Heading";
-import { Paragraph } from "components/documentation/Paragraph";
-import { Link } from "components/documentation/Link";
-import { Badge } from "components/documentation/Badge";
-import { Table } from "components/documentation/Table";
+import { Heading } from "./Heading";
+import { Paragraph } from "./Paragraph";
+import { Link } from "./Link";
+import { Badge } from "./Badge";
+import { Table } from "./Table";
 
 export { Heading, Paragraph, Link, Badge, Table };

@@ -1,6 +1,6 @@
 "use client";
 import { useEffect } from "react";
-import { useSetDefaultScale } from "components/Resume/hooks";
+import { useSetDefaultScale } from "./hooks";
 import {
   MagnifyingGlassIcon,
   ArrowDownTrayIcon,
