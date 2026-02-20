@@ -1,5 +1,5 @@
 import { cx } from "lib/cx";
-import { Tooltip } from "components/Tooltip";
+import { Tooltip } from "./Tooltip";
 
 type ReactButtonProps = React.ComponentProps<"button">;
 type ReactAnchorProps = React.ComponentProps<"a">;

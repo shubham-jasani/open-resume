@@ -1,7 +1,7 @@
 import { useEffect } from "react";
 import { Font } from "@react-pdf/renderer";
-import { ENGLISH_FONT_FAMILIES } from "components/fonts/constants";
-import { getAllFontFamiliesToLoad } from "components/fonts/lib";
+import { ENGLISH_FONT_FAMILIES } from "../ResumeForm/ThemeForm/constants";
+import { getAllFontFamiliesToLoad } from "./lib";
 
 /**
  * Register all fonts to React PDF so it can render fonts correctly in PDF

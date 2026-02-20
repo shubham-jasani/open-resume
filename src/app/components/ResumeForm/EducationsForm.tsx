@@ -2,8 +2,8 @@ import { Form, FormSection } from "components/ResumeForm/Form";
 import {
   BulletListTextarea,
   Input,
-} from "components/ResumeForm/Form/InputGroup";
-import { BulletListIconButton } from "components/ResumeForm/Form/IconButton";
+} from "./Form/InputGroup";
+import { BulletListIconButton } from "./Form/IconButton";
 import type { CreateHandleChangeArgsWithDescriptions } from "components/ResumeForm/types";
 import { useAppDispatch, useAppSelector } from "lib/redux/hooks";
 import { changeEducations, selectEducations } from "lib/redux/resumeSlice";

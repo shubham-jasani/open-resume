@@ -5,11 +5,11 @@ import type { TextItems } from "lib/parse-resume-from-pdf/types";
 import { groupTextItemsIntoLines } from "lib/parse-resume-from-pdf/group-text-items-into-lines";
 import { groupLinesIntoSections } from "lib/parse-resume-from-pdf/group-lines-into-sections";
 import { extractResumeFromSections } from "lib/parse-resume-from-pdf/extract-resume-from-sections";
-import { ResumeDropzone } from "components/ResumeDropzone";
+import { ResumeDropzone } from "../components/ResumeDropzone";
 import { cx } from "lib/cx";
 import { Heading, Link, Paragraph } from "components/documentation";
 import { ResumeTable } from "resume-parser/ResumeTable";
-import { FlexboxSpacer } from "components/FlexboxSpacer";
+import { FlexboxSpacer } from "../components/FlexboxSpacer";
 import { ResumeParserAlgorithmArticle } from "resume-parser/ResumeParserAlgorithmArticle";
 
 const RESUME_EXAMPLES = [
@@ -80,8 +80,7 @@ export default function ResumeParser() {
                   className={cx(
                     "flex-1 cursor-pointer rounded-md border-2 px-4 py-3 shadow-sm outline-none hover:bg-gray-50 focus:bg-gray-50",
                     example.fileUrl === fileUrl
-                      ? "border-blue-400"
-                      : "border-gray-300"
+                      ? "border-blue-400" :"border-gray-300"
                   )}
                   onClick={() => setFileUrl(example.fileUrl)}
                   onKeyDown={(e) => {

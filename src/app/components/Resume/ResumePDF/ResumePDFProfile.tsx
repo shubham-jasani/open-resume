@@ -2,8 +2,8 @@ import { View } from "@react-pdf/renderer";
 import {
   ResumePDFIcon,
   type IconType,
-} from "components/Resume/ResumePDF/common/ResumePDFIcon";
-import { styles, spacing } from "components/Resume/ResumePDF/styles";
+} from "./common/ResumePDFIcon";
+import { styles, spacing } from "./styles";
 import {
   ResumePDFLink,
   ResumePDFSection,

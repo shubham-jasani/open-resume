@@ -72,7 +72,7 @@ const createSubsections = (
   lines: Lines,
   isLineNewSubsection: IsLineNewSubsection
 ): Subsections => {
-  const subsections: Subsections = [];
+  let subsections: Subsections = [];
   let subsection: Lines = [];
   for (let i = 0; i < lines.length; i++) {
     const line = lines[i];

@@ -2,7 +2,7 @@ import { Form, FormSection } from "components/ResumeForm/Form";
 import {
   Input,
   BulletListTextarea,
-} from "components/ResumeForm/Form/InputGroup";
+} from "./Form/InputGroup";
 import type { CreateHandleChangeArgsWithDescriptions } from "components/ResumeForm/types";
 import { useAppDispatch, useAppSelector } from "lib/redux/hooks";
 import {

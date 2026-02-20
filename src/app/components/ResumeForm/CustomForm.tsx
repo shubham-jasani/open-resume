@@ -1,6 +1,6 @@
-import { Form } from "components/ResumeForm/Form";
-import { BulletListIconButton } from "components/ResumeForm/Form/IconButton";
-import { BulletListTextarea } from "components/ResumeForm/Form/InputGroup";
+import { Form } from "./Form";
+import { BulletListIconButton } from "./Form/IconButton";
+import { BulletListTextarea } from "./Form/InputGroup";
 import { useAppDispatch, useAppSelector } from "lib/redux/hooks";
 import { changeCustom, selectCustom } from "lib/redux/resumeSlice";
 import {

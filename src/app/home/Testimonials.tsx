@@ -1,29 +1,25 @@
 "use client";
-import heartSrc from "public/assets/heart.svg";
-import testimonialSpiegelSrc from "public/assets/testimonial-spiegel.jpg";
-import testimonialSantiSrc from "public/assets/testimonial-santi.jpg";
-import testimonialVivianSrc from "public/assets/testimonial-vivian.jpg";
 import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { useTailwindBreakpoints } from "lib/hooks/useTailwindBreakpoints";
 
 const TESTIMONIALS = [
   {
-    src: testimonialSpiegelSrc,
+    src: "/assets/testimonial-spiegel.jpg",
     quote:
-      "Students often make silly mistakes on their resume by using inconsistent bullet points or font sizes. OpenResume’s auto format feature is a great help to ensure consistent format.",
+      "Students often make silly mistakes on their resume by using inconsistent bullet points or font sizes. OpenResume\'s auto format feature is a great help to ensure consistent format.",
     name: "Ms. Spiegel",
     title: "Educator",
   },
   {
-    src: testimonialSantiSrc,
+    src: "/assets/testimonial-santi.jpg",
     quote:
       "I used OpenResume during my last job search and was invited to interview at top tech companies such as Google and Amazon thanks to its slick yet professional resume design.",
     name: "Santi",
     title: "Software Engineer",
   },
   {
-    src: testimonialVivianSrc,
+    src: "/assets/testimonial-vivian.jpg",
     quote:
       "Creating a professional resume on OpenResume is so smooth and easy! It saves me so much time and headache to not deal with google doc template.",
     name: "Vivian",
@@ -66,7 +62,7 @@ export const Testimonials = ({ children }: { children?: React.ReactNode }) => {
     <section className="mx-auto -mt-2 px-8 pb-24">
       <h2 className="mb-8 text-center text-3xl font-bold">
         People{" "}
-        <Image src={heartSrc} alt="love" className="-mt-1 inline-block w-7" />{" "}
+        <Image src="/assets/heart.svg" alt="love" className="-mt-1 inline-block w-7" width={28} height={28} />{" "}
         OpenResume
       </h2>
       <div className="mx-auto mt-10 h-[235px] max-w-lg lg:h-[400px] lg:pt-28">
@@ -93,6 +89,8 @@ export const Testimonials = ({ children }: { children?: React.ReactNode }) => {
                     className="hidden h-24 w-24 select-none rounded-full lg:block"
                     src={src}
                     alt="profile"
+                    width={96}
+                    height={96}
                   />
                   <div>
                     <blockquote>
@@ -116,6 +114,8 @@ export const Testimonials = ({ children }: { children?: React.ReactNode }) => {
                           className=" block h-12 w-12 select-none rounded-full"
                           src={src}
                           alt="profile"
+                          width={48}
+                          height={48}
                         />
                         <div>
                           <div className="font-semibold">{name}</div>

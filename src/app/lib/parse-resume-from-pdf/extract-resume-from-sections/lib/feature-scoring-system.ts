@@ -71,7 +71,7 @@ export const getTextWithHighestFeatureScore = (
     return ["", textScores] as const;
 
   // Note: If textItems is an empty array, textsWithHighestFeatureScore[0] is undefined, so we default it to empty string
-  const text = !returnConcatenatedStringForTextsWithSameHighestScore
+  let text = !returnConcatenatedStringForTextsWithSameHighestScore
     ? textsWithHighestFeatureScore[0] ?? ""
     : textsWithHighestFeatureScore.map((s) => s.trim()).join(" ");
 

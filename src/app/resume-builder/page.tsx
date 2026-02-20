@@ -1,8 +1,8 @@
 "use client";
 import { Provider } from "react-redux";
 import { store } from "lib/redux/store";
-import { ResumeForm } from "components/ResumeForm";
-import { Resume } from "components/Resume";
+import { ResumeForm } from "../components/ResumeForm";
+import { Resume } from "../components/Resume";
 
 export default function Create() {
   return (

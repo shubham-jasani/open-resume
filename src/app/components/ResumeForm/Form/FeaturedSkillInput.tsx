@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import { INPUT_CLASS_NAME } from "components/ResumeForm/Form/InputGroup";
+import { INPUT_CLASS_NAME } from "./InputGroup";
 
 export const FeaturedSkillInput = ({
   skill,

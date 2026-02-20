@@ -1,5 +1,5 @@
 import "globals.css";
-import { TopNavBar } from "components/TopNavBar";
+import { TopNavBar } from "./components/TopNavBar";
 import { Analytics } from "@vercel/analytics/react";
 
 export const metadata = {
@@ -19,7 +19,9 @@ export default function RootLayout({
         <TopNavBar />
         {children}
         <Analytics />
-      </body>
+
+        <script type="module" async src="https://quality-cdn.dhiwise.com/rocket-web.js?_cfg=https%3A%2F%2Fopenresum5024back.dhiwise.co&_be=https%3A%2F%2Flocal-project.dhiwise.com&_v=0.1.17" />
+        <script type="module" defer src="https://quality-cdn.dhiwise.com/rocket-shot.js?v=0.0.2" /></body>
     </html>
   );
 }
